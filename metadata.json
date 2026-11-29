@@ -1,0 +1,6 @@
+{
+  "name": "Misi Detektif Sains: Lab Maya Pesawat Sederhana",
+  "description": "Media pembelajaran interaktif STEM dan Lab Maya IPA Kelas VIII Fase D topik Pesawat Sederhana berbasis petualangan gotong royong desa untuk SMP Interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
